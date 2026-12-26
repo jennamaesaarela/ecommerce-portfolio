@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case study: From invisible to found on Google – Vexta Studio | Jennamae Saarela</title>
+<meta name="description" content="How Jennamae Saarela took Vexta Studio, a new streetwear webshop from Oulu, from zero Google Shopping listings to 4.96K approved products, 2.07K Google impressions and its first orders, with SEO, content and site-health fixes and no ad budget.">
+<meta property="og:title" content="From invisible to found on Google – Vexta Studio case study">
+<meta property="og:description" content="4.96K products on Google Shopping, 2.07K search impressions, average position 22.8 → 15.9 and 86 visits from ChatGPT. No ad budget.">
+<meta property="og:image" content="https://jennamaesaarela.github.io/Jennamae-portfolio/vexta-merchant-center-overview-dec20.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#2E3F35;--green-2:#3A4D41;--sage:#8A9A7B;--sage-l:#D6DCCD;
+  --beige:#F3EFE6;--paper:#FBF9F5;--caramel:#B07D52;--caramel-d:#8F6340;
+  --ink:#24302A;--text:#4A4F48;--muted:#7C8279;--line:#E2DDD2;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--beige);color:var(--ink);font-family:Jost,system-ui,sans-serif;font-weight:300;line-height:1.75;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--caramel-d)}a:hover{color:var(--green)}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;margin:0;line-height:1.08;color:var(--ink)}
+h2{font-size:clamp(36px,4.6vw,52px);letter-spacing:-.01em}
+h2 em,h1 em{font-style:italic;font-weight:500;color:var(--caramel)}
+h3{font-size:26px;margin-bottom:8px}
+p{margin:0 0 14px;font-size:17px;color:var(--text)}
+.container{max-width:1120px;margin:0 auto;padding:0 28px}
+.narrow{max-width:760px}
+.kicker{font-size:12.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--caramel);margin:0 0 18px;font-weight:500}
+
+/* top bar */
+.topbar{position:sticky;top:0;z-index:20;background:rgba(46,63,53,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08)}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;height:60px}
+.topbar a{color:var(--beige);text-decoration:none;font-size:13px;letter-spacing:.16em;text-transform:uppercase}
+.topbar a:hover{color:#fff}
+.topbar .name{font-family:'Cormorant Garamond',serif;font-size:21px;letter-spacing:0;text-transform:none;font-weight:600}
+.topbar nav{display:flex;gap:28px}
+@media(max-width:760px){.topbar nav a:not(.cta-link){display:none}}
+.cta-link{border:1px solid rgba(243,239,230,.5);padding:8px 16px}
+
+/* hero */
+.hero{background:var(--green);color:var(--beige);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-180px;top:-160px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(138,154,123,.35),rgba(138,154,123,0) 70%)}
+.hero::after{content:"";position:absolute;left:-120px;bottom:-260px;width:520px;height:520px;border-radius:50%;border:1px solid rgba(214,220,205,.15)}
+.hero .container{position:relative;z-index:1;padding-top:96px;padding-bottom:110px}
+.hero .kicker{color:var(--sage-l)}
+.hero h1{color:#fff;font-size:clamp(46px,7.4vw,92px);max-width:900px}
+.hero h1 em{color:#D9B48F}
+.hero .lead{font-size:clamp(18px,2vw,21px);color:rgba(243,239,230,.85);max-width:640px;margin-top:26px}
+.meta{display:flex;flex-wrap:wrap;gap:14px;margin-top:38px}
+.chip{display:inline-flex;gap:8px;align-items:center;padding:9px 16px;border:1px solid rgba(214,220,205,.28);border-radius:40px;font-size:14px;color:rgba(243,239,230,.9)}
+.chip b{font-weight:500;color:#fff}
+.chip a{color:#D9B48F}
+
+/* stats */
+.stats{margin-top:-58px;position:relative;z-index:2}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);background:var(--paper);border:1px solid var(--line);box-shadow:0 30px 60px -30px rgba(36,48,42,.35)}
+.stat{padding:34px 28px;border-right:1px solid var(--line)}
+.stat:last-child{border-right:none}
+.stat .num{font-family:'Cormorant Garamond',serif;font-size:clamp(40px,4.4vw,56px);font-weight:700;line-height:1;color:var(--green)}
+.stat .num small{font-size:.55em;color:var(--caramel);font-weight:600}
+.stat .lbl{margin-top:12px;font-size:14.5px;color:var(--muted);line-height:1.5}
+@media(max-width:880px){.stats-grid{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:none}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:480px){.stats-grid{grid-template-columns:1fr}.stat{border-right:none;border-bottom:1px solid var(--line)}}
+.footnote{font-size:13px;color:var(--muted);margin-top:14px}
+
+section{padding:110px 0}
+.split{display:grid;grid-template-columns:1fr 1.2fr;gap:72px;align-items:start}
+@media(max-width:880px){.split{grid-template-columns:1fr;gap:32px}section{padding:80px 0}}
+
+/* summary band */
+.summary{background:var(--paper);border:1px solid var(--line);padding:44px 48px;display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+.summary h3{font-size:22px}
+.summary p{font-size:16px;margin:0}
+.summary .tag{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--sage);font-weight:500;margin-bottom:10px;display:block}
+@media(max-width:880px){.summary{grid-template-columns:1fr;padding:32px}}
+
+/* challenge list */
+.problems{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.problems li{display:flex;gap:18px;align-items:flex-start;background:var(--paper);border:1px solid var(--line);padding:20px 24px;font-size:16.5px;color:var(--text)}
+.problems .x{flex:0 0 30px;height:30px;border-radius:50%;background:#F1E4D8;color:var(--caramel-d);display:grid;place-items:center;font-weight:500;font-size:15px}
+
+/* process */
+.process{background:var(--green);color:var(--beige)}
+.process h2{color:#fff}
+.process .kicker{color:var(--sage-l)}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:56px;border-top:1px solid rgba(214,220,205,.2)}
+.step{padding:28px 22px 0 0}
+.step .n{font-family:'Cormorant Garamond',serif;font-size:46px;color:#D9B48F;line-height:1}
+.step h3{color:#fff;font-size:21px;margin:12px 0 8px}
+.step p{color:rgba(243,239,230,.75);font-size:15px;line-height:1.6}
+@media(max-width:980px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+
+/* work blocks */
+.work{display:grid;gap:96px}
+.block{display:grid;grid-template-columns:300px 1fr;gap:56px}
+.block .side .n{font-family:'Cormorant Garamond',serif;font-size:80px;font-weight:700;color:var(--sage-l);line-height:.9}
+.block .side h3{font-size:30px;margin-top:10px}
+.block .side .pill{display:inline-block;margin-top:14px;padding:5px 12px;border-radius:30px;background:var(--sage-l);color:var(--green);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:500}
+@media(max-width:880px){.block{grid-template-columns:1fr;gap:20px}.block .side .n{font-size:60px}}
+.checks{list-style:none;padding:0;margin:6px 0 0}
+.checks li{position:relative;padding-left:32px;margin-bottom:12px;font-size:16.5px;color:var(--text)}
+.checks li::before{content:"";position:absolute;left:0;top:7px;width:18px;height:18px;border-radius:50%;background:var(--sage) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat}
+
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
+.shots.one{grid-template-columns:1fr}
+@media(max-width:700px){.shots{grid-template-columns:1fr}}
+figure{margin:0}
+.shot{background:#fff;border:1px solid var(--line);padding:10px;cursor:zoom-in;transition:transform .35s ease,box-shadow .35s ease}
+.shot:hover{transform:translateY(-4px);box-shadow:0 24px 40px -24px rgba(36,48,42,.4)}
+figcaption{font-size:13.5px;color:var(--muted);margin-top:10px;line-height:1.55}
+
+/* before after */
+.ba{display:grid;gap:16px;margin-top:24px}
+.ba-row{display:grid;grid-template-columns:170px 1fr 1fr;border:1px solid var(--line);background:var(--paper)}
+.ba-row > div{padding:18px 20px;font-size:15.5px;color:var(--text);line-height:1.6}
+.ba-row .what{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:600;color:var(--ink);border-right:1px solid var(--line)}
+.ba-row .before{border-right:1px solid var(--line);color:var(--muted)}
+.ba-row .after{background:#EEF1E8;color:var(--green)}
+.ba-row .lab{display:block;font-family:Jost,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:6px;font-weight:500}
+.ba-row .before .lab{color:#B4A796}
+.ba-row .after .lab{color:var(--sage)}
+@media(max-width:760px){.ba-row{grid-template-columns:1fr}.ba-row .what,.ba-row .before{border-right:none;border-bottom:1px solid var(--line)}}
+
+/* results */
+.results{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.res-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:40px}
+@media(max-width:760px){.res-grid{grid-template-columns:1fr}}
+.res{border:1px solid var(--line);background:var(--beige);padding:28px 30px;display:flex;gap:22px;align-items:flex-start}
+.res .big{font-family:'Cormorant Garamond',serif;font-size:44px;font-weight:700;color:var(--green);line-height:1;min-width:120px}
+.res p{margin:0;font-size:16px}
+.callout{margin-top:40px;border-left:3px solid var(--caramel);background:#F4ECE2;padding:24px 28px}
+.callout p{margin:0;color:var(--ink)}
+
+/* learnings */
+.learn{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+.learn div{background:var(--paper);border:1px solid var(--line);padding:26px}
+.learn h3{font-size:22px}
+.learn p{font-size:15.5px;margin:0}
+@media(max-width:980px){.learn{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.learn{grid-template-columns:1fr}}
+
+/* tools */
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.tools span{padding:9px 16px;border:1px solid var(--line);background:var(--paper);border-radius:30px;font-size:14.5px;color:var(--text)}
+
+/* cta */
+.cta{background:var(--green);color:var(--beige);text-align:center;position:relative;overflow:hidden}
+.cta::before{content:"";position:absolute;left:50%;top:-300px;transform:translateX(-50%);width:800px;height:800px;border-radius:50%;background:radial-gradient(circle,rgba(176,125,82,.22),rgba(176,125,82,0) 65%)}
+.cta .container{position:relative}
+.cta h2{color:#fff;font-size:clamp(40px,5.6vw,66px)}
+.cta h2 em{color:#D9B48F}
+.cta p{color:rgba(243,239,230,.82);max-width:620px;margin:22px auto 0;font-size:18px}
+.offer{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:900px;margin:46px auto 0;text-align:left}
+.offer div{border:1px solid rgba(214,220,205,.22);padding:22px;font-size:15.5px;color:rgba(243,239,230,.88);line-height:1.6}
+.offer b{display:block;font-family:'Cormorant Garamond',serif;font-size:22px;color:#fff;font-weight:600;margin-bottom:6px}
+@media(max-width:760px){.offer{grid-template-columns:1fr}}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:44px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 28px;font-size:13.5px;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;font-weight:500;border:1px solid rgba(243,239,230,.55);color:var(--beige);transition:all .25s}
+.btn:hover{background:var(--beige);color:var(--green)}
+.btn.primary{background:var(--caramel);border-color:var(--caramel);color:#fff}
+.btn.primary:hover{background:#C18E62;border-color:#C18E62;color:#fff}
+footer{background:#24322A;color:rgba(243,239,230,.6);font-size:14px}
+footer .container{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:26px;padding-bottom:26px}
+footer a{color:rgba(243,239,230,.85);text-decoration:none}
+
+/* lightbox */
+.lb{position:fixed;inset:0;background:rgba(20,28,24,.92);display:none;align-items:center;justify-content:center;padding:4vw;z-index:50;cursor:zoom-out}
+.lb.open{display:flex}
+.lb img{max-height:90vh;width:auto;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.shot{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <a class="name" href="./">Jennamae Saarela</a>
+    <nav>
+      <a href="#challenge">Challenge</a>
+      <a href="#work">The work</a>
+      <a href="#results">Results</a>
+      <a class="cta-link" href="#contact">Work with me</a>
+    </nav>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="container">
+    <p class="kicker">Case study · Ecommerce SEO &amp; Google Shopping</p>
+    <h1>From invisible to <em>found on Google</em>, with zero ad budget.</h1>
+    <p class="lead">How I took Vexta Studio, a new made-to-order streetwear brand from Oulu, from no product listings on Google to 4.96K approved products on Google Shopping, a climbing search position and its first paying customers, with SEO, content and site-health work done in-house.</p>
+    <div class="meta">
+      <span class="chip"><b>Role</b> Founder · all ecommerce work</span>
+      <span class="chip"><b>Platform</b> <a href="https://www.vexta.studio">vexta.studio</a> (Wix)</span>
+      <span class="chip"><b>Markets</b> 23 EU countries + US</span>
+      <span class="chip"><b>Period</b> Sep – Dec 2026</span>
+    </div>
+  </div>
+</header>
+
+<div class="container stats">
+  <div class="stats-grid reveal">
+    <div class="stat"><div class="num">4.96K</div><div class="lbl">products approved in Google Merchant Center, 0 not approved</div></div>
+    <div class="stat"><div class="num">2.07K</div><div class="lbl">Google search impressions in 3 months, 75 clicks</div></div>
+    <div class="stat"><div class="num">15.9</div><div class="lbl">average Google position, up from 22.8 ten days earlier</div></div>
+    <div class="stat"><div class="num">+102<small>%</small></div><div class="lbl">unique visitors in 30 days (121 vs. 60), 86 of the visits from ChatGPT</div></div>
+  </div>
+  <p class="footnote">Figures from Google Merchant Center, Google Search Console and Wix Analytics, as of 20 December 2026. An early-stage store, measured honestly.</p>
+</div>
+
+<section>
+  <div class="container">
+    <div class="summary reveal">
+      <div><span class="tag">The situation</span><h3>A new brand nobody could find</h3><p>No ad budget, page-2 rankings and no products in Google Shopping.</p></div>
+      <div><span class="tag">The approach</span><h3>Free channels, done properly</h3><p>Merchant Center, search-led page rewrites, helpful content and technical clean-up.</p></div>
+      <div><span class="tag">The outcome</span><h3>Products live on Google</h3><p>4.96K products live on Google, impressions past 2,000, visitors doubled and the first orders in.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="challenge" style="padding-top:0">
+  <div class="container split">
+    <div class="reveal">
+      <p class="kicker">01 · The challenge</p>
+      <h2>Great products, <em>but Google</em> didn't show them.</h2>
+      <p style="margin-top:22px">Vexta Studio is a new brand with no advertising budget. Every customer had to come through free channels, but Google rarely showed the site, and when it did, people seldom clicked.</p>
+    </div>
+    <ul class="problems reveal">
+      <li><span class="x">1</span>Average Google position around 20: page 2, where almost nobody looks.</li>
+      <li><span class="x">2</span>No products showing in Google Shopping free listings.</li>
+      <li><span class="x">3</span>The page Google showed for "cyber sigilism" (48 impressions) never explained the term, so it got no clicks.</li>
+      <li><span class="x">4</span>Product pages used generic supplier descriptions with no focus keywords.</li>
+      <li><span class="x">5</span>Search Console reported broken pages (404) and pages Google chose not to index.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="process">
+  <div class="container">
+    <p class="kicker">02 · The approach</p>
+    <h2>A clear, five-step <em>visibility plan</em></h2>
+    <div class="steps">
+      <div class="step reveal"><div class="n">01</div><h3>Shopping feed</h3><p>Merchant Center set-up, shipping for 24 markets, every variant fixed.</p></div>
+      <div class="step reveal"><div class="n">02</div><h3>Search intent</h3><p>Rewrote pages to answer the exact searches Google was already showing them for.</p></div>
+      <div class="step reveal"><div class="n">03</div><h3>Content</h3><p>Blog posts built around real questions, each linking straight to a product.</p></div>
+      <div class="step reveal"><div class="n">04</div><h3>Site health</h3><p>301 redirects, removal of weak pages and indexing requests.</p></div>
+      <div class="step reveal"><div class="n">05</div><h3>Distribution</h3><p>Pinterest, TikTok and Facebook to bring first visits faster.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="container">
+    <p class="kicker reveal">03 · The work</p>
+    <h2 class="reveal" style="max-width:760px">What I did, <em>step by step</em></h2>
+
+    <div class="work" style="margin-top:64px">
+
+      <div class="block reveal">
+        <div class="side"><div class="n">01</div><h3>Google Shopping free listings</h3><span class="pill">Merchant Center</span></div>
+        <div>
+          <p>I connected the store to Google Merchant Center and set up shipping for 23 EU countries and the US. After I fixed the missing product data, <strong style="font-weight:500;color:var(--ink)">4,650 product variants were approved with 0 rejected</strong>. By 20 December that grew to <strong style="font-weight:500;color:var(--ink)">4.96K approved products, 0 not approved</strong>, and Shopping clicks rose to 41 in 28 days (+141%), all at no cost.</p>
+          <ul class="checks">
+            <li>Store connected and website verified</li>
+            <li>Shipping set up for 24 markets</li>
+            <li>Missing product data fixed until 0 products were rejected</li>
+            <li>Store quality rated "Good" in Germany and the Netherlands</li>
+          </ul>
+          <div class="shots one">
+            <figure><img class="shot" src="vexta-merchant-center-overview-dec20.jpg" alt="Google Merchant Center overview: 41 clicks in 28 days, up 141%, 4.96K products approved, 0 not approved" loading="lazy"><figcaption>20 December 2026: 41 Shopping clicks in 28 days (+141%) and 4.96K products approved, 0 not approved.</figcaption></figure>
+          </div>
+          <div class="shots">
+            <figure><img class="shot" src="vexta-merchant-center-status-dec20.jpg" alt="Merchant Center product status over 28 days: all products approved" loading="lazy"><figcaption>Product status over 28 days: the whole catalogue stays approved as new products are added.</figcaption></figure>
+            <figure><img class="shot" src="vexta-merchant-center-products-dec20.jpg" alt="Merchant Center product list with every product marked approved and in stock" loading="lazy"><figcaption>Every product approved and in stock, updated daily from the Wix store.</figcaption></figure>
+          </div>
+        </div>
+      </div>
+
+      <div class="block reveal">
+        <div class="side"><div class="n">02</div><h3>Matching pages to real searches</h3><span class="pill">On-page SEO</span></div>
+        <div>
+          <p>In Search Console I looked at which searches already showed the site, then rewrote pages to answer those searches directly.</p>
+          <div class="ba">
+            <div class="ba-row"><div class="what">Cyber sigilism page</div><div class="before"><span class="lab">Before</span>48 impressions, 0 clicks: the term was never explained</div><div class="after"><span class="lab">After</span>Three thin posts merged into one full guide with 301 redirects. Impressions up 1,927%: now 499, Vexta's most-shown page</div></div>
+            <div class="ba-row"><div class="what">Product pages</div><div class="before"><span class="lab">Before</span>Supplier text, no focus keyword</div><div class="after"><span class="lab">After</span>Original descriptions, a focus keyword per product (e.g. "eagle graphic hoodie"), SEO title and meta description</div></div>
+            <div class="ba-row"><div class="what">Similar products</div><div class="before"><span class="lab">Before</span>Several versions competing for the same search</div><div class="after"><span class="lab">After</span>A different keyword for each version: tee, oversized tee, hoodie, crop top</div></div>
+          </div>
+          <div class="shots one">
+            <figure><img class="shot" src="vexta-search-console-queries-dec20.jpg" alt="Search Console top queries: vexta studio 13 clicks, cyber sigilism clothing brand 3 clicks, cyber sigilism 114 impressions, valhalla 126 impressions" loading="lazy"><figcaption>The searches that now find Vexta: brand, niche ("cyber sigilism clothing brand", "viking streetwear") and topic searches like "valhalla" and "cyber sigilism".</figcaption></figure>
+          </div>
+          <div class="shots one">
+            <figure><img class="shot" src="images/merchant-listings.jpg" alt="Search Console merchant listings: valid items grew from 0 to 49" loading="lazy"><figcaption>Product listings shown in Google search grew from 0 to 49 valid items (55 by 20 December).</figcaption></figure>
+          </div>
+        </div>
+      </div>
+
+      <div class="block reveal">
+        <div class="side"><div class="n">03</div><h3>Content that answers questions</h3><span class="pill">Content SEO</span></div>
+        <div>
+          <p>I published blog posts based on searches people were already making, each linking to a product:</p>
+          <ul class="checks">
+            <li><strong style="font-weight:500;color:var(--ink)">"What Is Cyber Sigilism?"</strong>, one complete guide with sources, now the site's most-shown page</li>
+            <li><strong style="font-weight:500;color:var(--ink)">"What Is Mineral Wash?"</strong>, explaining the fabric behind the bestselling tees</li>
+            <li><strong style="font-weight:500;color:var(--ink)">Viking streetwear</strong> and <strong style="font-weight:500;color:var(--ink)">"What Is Valhalla?"</strong>, linking to the Viking Collection</li>
+            <li><strong style="font-weight:500;color:var(--ink)">Dark streetwear Christmas gift guide</strong> with an instant eGift card option, plus FAQs for AI answers</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="block reveal">
+        <div class="side"><div class="n">04</div><h3>Site health</h3><span class="pill">Technical SEO</span></div>
+        <div>
+          <ul class="checks">
+            <li>301 redirects for removed pages, so visitors and Google always land on a working page</li>
+            <li>Removed two weak products and redirected them</li>
+            <li>Merged duplicate posts into one stronger guide, with 301 redirects from the old URLs</li>
+            <li>Requested indexing for every updated page</li>
+            <li>Set up Bing Webmaster Tools with a submitted sitemap (58 URLs), which also feeds Copilot and ChatGPT search</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="block reveal">
+        <div class="side"><div class="n">05</div><h3>Sharing beyond Google</h3><span class="pill">Distribution</span></div>
+        <div>
+          <p>Every new post and product went out as Pinterest pins with keyword titles, plus TikTok and Facebook posts, to bring first visits faster and send early signals to Google.</p>
+          <ul class="checks">
+            <li>Pinterest catalog connected: 4,900 products synced daily as shoppable pins, approved merchant status</li>
+            <li>Pinterest reach: 3.4K impressions in 30 days (+68%), saves +166%</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="results" class="results">
+  <div class="container">
+    <p class="kicker reveal">04 · Results so far</p>
+    <h2 class="reveal" style="max-width:760px">Measurable progress <em>in three months</em></h2>
+    <p class="reveal" style="margin-top:16px;max-width:680px">Updated 20 December 2026, from Google Search Console, Google Merchant Center, Wix Analytics and Pinterest Analytics.</p>
+    <div class="res-grid">
+      <div class="res reveal"><div class="big">2.07K</div><p>Google search impressions in 3 months and 75 clicks, double the 1.01K impressions ten days earlier</p></div>
+      <div class="res reveal"><div class="big">15.9</div><p>average Google position, up from 22.8 on 10 December: pages moving towards page one</p></div>
+      <div class="res reveal"><div class="big">+102%</div><p>unique visitors in 30 days (121 vs. 60) and +62% sessions (146 vs. 90), 83% on mobile</p></div>
+      <div class="res reveal"><div class="big">86</div><p>visits from ChatGPT in 30 days, up from 22: the site is being recommended in AI answers</p></div>
+      <div class="res reveal"><div class="big">+141%</div><p>Google Shopping clicks: 41 in 28 days, with all 4.96K products approved</p></div>
+      <div class="res reveal"><div class="big">+153%</div><p>clicks from Google searches in 30 days (38), reported by Wix</p></div>
+      <div class="res reveal"><div class="big">31.4%</div><p>click-through rate on "vexta studio" searches, average position 5</p></div>
+      <div class="res reveal"><div class="big">30%</div><p>click-through rate on "cyber sigilism clothing brand", average position 9.6: page one for the niche</p></div>
+    </div>
+    <div class="shots one reveal" style="margin-top:36px">
+      <figure><img class="shot" src="vexta-search-console-3-months-dec20.jpg" alt="Google Search Console, 3 months: 75 clicks, 2.07K impressions, 3.6% CTR, average position 15.9" loading="lazy"><figcaption>Search Console, last 3 months: 75 clicks, 2.07K impressions and an average position of 15.9. Impressions climb steeply from late November, when the changes went live.</figcaption></figure>
+    </div>
+    <div class="shots reveal">
+      <figure><img class="shot" src="vexta-wix-traffic-sources-dec20.jpg" alt="Wix top traffic sources, last 30 days: ChatGPT 86 sessions, Google 32, Direct 24" loading="lazy"><figcaption>Traffic sources, last 30 days vs. the month before: ChatGPT 86 (from 22), Direct 24, Google 32.</figcaption></figure>
+      <figure><img class="shot" src="vexta-wix-traffic-overview-dec20.jpg" alt="Wix traffic overview: 146 sessions up 62%, 121 unique visitors up 102%, 83% mobile, top countries Finland and Germany" loading="lazy"><figcaption>146 sessions (+62%) and 121 unique visitors (+102%), 83% on mobile, led by Finland and Germany.</figcaption></figure>
+    </div>
+    <div class="shots reveal">
+      <figure><img class="shot" src="vexta-wix-google-queries-dec20.jpg" alt="Wix top Google search queries: valhalla, cyber sigilism, vexta studio, mineral wash" loading="lazy"><figcaption>Top Google searches in 30 days: content topics like "valhalla", "cyber sigilism" and "mineral wash" bring new people to the brand.</figcaption></figure>
+      <figure><img class="shot" src="vexta-wix-marketing-dec20.jpg" alt="Wix marketing overview: 38 clicks from Google searches, up 153%" loading="lazy"><figcaption>38 clicks from Google searches in 30 days (+153%).</figcaption></figure>
+    </div>
+    <div class="callout reveal">
+      <p><strong style="font-weight:500">Milestone:</strong> Vexta Studio received its first orders in December 2026: €71 from 2 orders. The store now has real buyers, not just visitors.</p>
+    </div>
+    <div class="callout reveal" style="margin-top:16px">
+      <p><strong style="font-weight:500">What's next:</strong> the cyber sigilism guide, the mineral wash post and the Valhalla post get hundreds of impressions but few clicks yet. The next step is rewriting their titles and meta descriptions to match "meaning" searches. The goal is to move the average position from 15.9 onto Google's first page. I'll keep this case study updated.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <p class="kicker reveal">05 · Key takeaways</p>
+    <h2 class="reveal">What I'd bring <em>to your store</em></h2>
+    <div class="learn">
+      <div class="reveal"><h3>Start from real searches</h3><p>Search Console shows demand you didn't know existed. The best pages answer those exact questions.</p></div>
+      <div class="reveal"><h3>Free listings first</h3><p>Correct shipping and product data opens Google Shopping without spending on ads.</p></div>
+      <div class="reveal"><h3>Fewer, stronger pages</h3><p>Removing weak pages and redirecting them keeps the site clean and trusted by Google.</p></div>
+      <div class="reveal"><h3>Measure, then move</h3><p>SEO takes weeks. Change one thing, measure it, then take the next step.</p></div>
+    </div>
+    <div class="tools reveal">
+      <span>Wix</span><span>Google Merchant Center</span><span>Google Search Console</span><span>Wix SEO tools</span><span>Pinterest Business</span><span>TikTok Studio</span><span>Bing Webmaster Tools</span><span>Pinterest Catalogs</span><span>Meta Business Suite</span><span>Canva AI</span><span>Adobe Firefly</span><span>Claude</span>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="cta">
+  <div class="container">
+    <p class="kicker" style="color:var(--sage-l)">Work with me</p>
+    <h2>Want your products <em>found on Google?</em></h2>
+    <p>I help online stores set up Google Shopping, fix Merchant Center errors and improve product-page SEO. Hands-on, clearly reported, Europe time zone.</p>
+    <div class="offer">
+      <div><b>Google Shopping set-up</b>Merchant Center, store connection, shipping policies and free listings.</div>
+      <div><b>Feed &amp; error fixes</b>Disapproved and limited products, missing data, policy issues.</div>
+      <div><b>Product-page SEO</b>Search-led titles, descriptions and meta tags that bring clicks.</div>
+    </div>
+    <div class="btns">
+      <a class="btn primary" href="mailto:magdayaojennamae288@gmail.com?subject=Google%20Shopping%20%2F%20SEO%20for%20my%20store">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/jennamae-saarela-23970b318/">LinkedIn</a>
+      <a class="btn" href="tel:+358413123397">041 312 3397</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <span>© 2026 Jennamae Saarela · Oulu, Finland</span>
+    <a href="./">← Back to portfolio</a>
+  </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-label="Enlarged screenshot"><img alt=""></div>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});}
+  else{
+    var io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}})},{threshold:.12});
+    els.forEach(function(e){io.observe(e)});
+  }
+  var lb=document.getElementById('lb'),lbi=lb.querySelector('img');
+  document.querySelectorAll('img.shot').forEach(function(im){
+    im.addEventListener('click',function(){lbi.src=im.src;lbi.alt=im.alt;lb.classList.add('open');});
+  });
+  lb.addEventListener('click',function(){lb.classList.remove('open');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('open');});
+})();
+</script>
+</body>
+</html>
